@@ -23,7 +23,7 @@
     "@codemirror/state": "^6.7.6",
     "@codemirror/view": "^6.44.3",
     "codemirror-lang-mermaid": "^0.5.0",
-    "mermaid": "^12.4.1"
+    "mermaid": "^13.0.0"
   },
   "devDependencies": {
     "jsdom": "^31.1.0",
